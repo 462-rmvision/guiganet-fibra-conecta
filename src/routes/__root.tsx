@@ -92,6 +92,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { name: "author", content: "GuiGaNet Fibra" },
       { name: "theme-color", content: "#101010" },
+      { property: "og:image", content: "https://guiganet-fibra-conecta-main.vercel.app/og-image.png" },
+      { property: "og:image:alt", content: "GuiGaNet Fibra" },
       { property: "og:site_name", content: "GuiGaNet Fibra" },
       { property: "og:locale", content: "pt_BR" },
       { property: "og:title", content: "GuiGaNet Fibra | Internet Fibra Óptica" },
@@ -101,6 +103,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://guiganet-fibra-conecta-main.vercel.app/og-image.png" },
+      { name: "twitter:image:alt", content: "GuiGaNet Fibra" },
     ],
     links: [
       {
