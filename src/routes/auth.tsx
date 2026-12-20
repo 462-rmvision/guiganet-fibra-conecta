@@ -2,7 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { Loader2 } from "lucide-react";
 import { useEffect, useState, type FormEvent } from "react";
-import logo from "@/assets/logo.png.asset.json";
+import logo from "@/assets/guiganet-logo.png";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -94,7 +94,7 @@ function AuthPage() {
     <div className="grid min-h-screen place-items-center bg-ink px-4 py-10">
       <div className="w-full max-w-sm">
         <Link to="/" aria-label="Voltar ao site">
-          <img src={logo.url} alt="GuiGaNet Fibra" width={720} height={603} className="mx-auto h-28 w-auto" />
+          <img src={logo} alt="GuiGaNet Fibra" width={720} height={603} className="mx-auto h-28 w-auto" />
         </Link>
         <form onSubmit={onSubmit} noValidate className="mt-8 grid gap-5 rounded-lg bg-card p-7">
           <div>

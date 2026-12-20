@@ -1,7 +1,7 @@
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { createFileRoute, Link, Outlet, useNavigate } from "@tanstack/react-router";
 import { ExternalLink, LogOut } from "lucide-react";
-import logo from "@/assets/logo-horizontal.png.asset.json";
+import logo from "@/assets/guiganet-logo-horizontal.png";
 import { LoadingRow } from "@/components/admin/shared";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
@@ -74,7 +74,7 @@ function AdminLayout() {
     <div className="min-h-screen bg-mist">
       <header className="sticky top-0 z-30 bg-ink text-ink-foreground">
         <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 px-4">
-          <img src={logo.url} alt="GuiGaNet Fibra" width={900} height={206} className="h-7 w-auto" />
+          <img src={logo} alt="GuiGaNet Fibra" width={900} height={206} className="h-7 w-auto" />
           <span className="eyebrow hidden text-ink-muted sm:block">Painel</span>
           <div className="ml-auto flex items-center gap-1">
             <Button asChild variant="ghost" size="sm" className="text-ink-foreground hover:bg-graphite hover:text-ink-foreground">

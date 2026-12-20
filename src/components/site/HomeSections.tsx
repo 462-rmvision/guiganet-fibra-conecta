@@ -244,7 +244,7 @@ export function AboutTeaser() {
   return (
     <section className="relative isolate overflow-hidden bg-graphite py-16 text-ink-foreground sm:py-28">
       <img
-        src={fibra.url}
+        src={fibra}
         alt=""
         width={1600}
         height={900}

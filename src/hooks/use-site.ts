@@ -1,22 +1,22 @@
 import { useSuspenseQuery } from "@tanstack/react-query";
-import conexaoSofa from "@/assets/conexao-sofa.jpg.asset.json";
-import dispositivos from "@/assets/dispositivos.jpg.asset.json";
-import estudo from "@/assets/estudo.jpg.asset.json";
-import familia from "@/assets/familia.jpg.asset.json";
-import fibra from "@/assets/fibra.jpg.asset.json";
-import jogos from "@/assets/jogos.jpg.asset.json";
-import trabalho from "@/assets/trabalho.jpg.asset.json";
+import conexaoSofa from "@/assets/conexao-sofa.jpg";
+import dispositivos from "@/assets/dispositivos.jpg";
+import estudo from "@/assets/estudo.jpg";
+import familia from "@/assets/familia.jpg";
+import fibra from "@/assets/fibra.jpg";
+import jogos from "@/assets/jogos.jpg";
+import trabalho from "@/assets/trabalho.jpg";
 import { siteDataQuery } from "@/lib/site-queries";
 import { whatsappUrl, type BannerSlot } from "@/lib/site-settings";
 
 export const DEFAULT_IMAGES: Record<BannerSlot, { url: string; alt: string }> = {
-  hero: { url: conexaoSofa.url, alt: "Mulher sorrindo no sofá, usando o celular com o notebook ao lado" },
-  familia: { url: familia.url, alt: "Família assistindo a um filme no sofá" },
-  estudo: { url: estudo.url, alt: "Estudante fazendo anotações em frente ao notebook" },
-  trabalho: { url: trabalho.url, alt: "Profissional em videochamada no escritório de casa" },
-  jogos: { url: jogos.url, alt: "Jovem com headset jogando online no computador" },
-  dispositivos: { url: dispositivos.url, alt: "Roteador Wi-Fi, celular e tablet sobre um aparador" },
-  fibra: { url: fibra.url, alt: "" },
+  hero: { url: conexaoSofa, alt: "Mulher sorrindo no sofá, usando o celular com o notebook ao lado" },
+  familia: { url: familia, alt: "Família assistindo a um filme no sofá" },
+  estudo: { url: estudo, alt: "Estudante fazendo anotações em frente ao notebook" },
+  trabalho: { url: trabalho, alt: "Profissional em videochamada no escritório de casa" },
+  jogos: { url: jogos, alt: "Jovem com headset jogando online no computador" },
+  dispositivos: { url: dispositivos, alt: "Roteador Wi-Fi, celular e tablet sobre um aparador" },
+  fibra: { url: fibra, alt: "" },
 };
 
 export function useSite() {

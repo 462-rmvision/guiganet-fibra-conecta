@@ -1,8 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { Menu, Phone, X } from "lucide-react";
 import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
-import logoHorizontal from "@/assets/logo-horizontal.png.asset.json";
-import logoStacked from "@/assets/logo.png.asset.json";
+import logoHorizontal from "@/assets/guiganet-logo-horizontal.png";
+import logoStacked from "@/assets/guiganet-logo.png";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetClose, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { useSite } from "@/hooks/use-site";
@@ -46,7 +46,7 @@ function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const logo = settings.logoUrl || logoHorizontal.url;
+  const logo = settings.logoUrl || logoHorizontal;
 
   return (
     <header
@@ -174,7 +174,7 @@ function Header() {
 
 function Footer() {
   const { settings, plans, whatsapp } = useSite();
-  const logo = settings.logoUrl || logoStacked.url;
+  const logo = settings.logoUrl || logoStacked;
   const linkClass = "text-sm text-ink-muted transition-colors hover:text-ink-foreground";
 
   return (
