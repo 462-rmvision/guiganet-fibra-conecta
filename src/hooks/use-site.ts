@@ -19,6 +19,15 @@ export const DEFAULT_IMAGES: Record<BannerSlot, { url: string; alt: string }> = 
   fibra: { url: fibra, alt: "" },
 };
 
+const LOCAL_INSTAGRAM_IMAGES = [
+  "/instagram/post-200.jpg",
+  "/instagram/post-roteador.jpg",
+  "/instagram/post-central.jpg",
+  "/instagram/post-segura.jpg",
+  "/instagram/post-saudade.jpg",
+  "/instagram/post-consumidor.jpg",
+];
+
 export function useSite() {
   const { data } = useSuspenseQuery(siteDataQuery);
   const image = (slot: BannerSlot) => {
@@ -26,5 +35,9 @@ export function useSite() {
     return custom ? { url: custom.url, alt: custom.alt || DEFAULT_IMAGES[slot].alt } : DEFAULT_IMAGES[slot];
   };
   const whatsapp = (message?: string) => whatsappUrl(data.settings, message);
-  return { ...data, image, whatsapp };
+  const instagram = data.instagram.map((post, index) => ({
+    ...post,
+    image_url: LOCAL_INSTAGRAM_IMAGES[index] ?? post.image_url,
+  }));
+  return { ...data, instagram, image, whatsapp };
 }
