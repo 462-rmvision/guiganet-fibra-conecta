@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Public pages read everything through `getSiteData` (`src/lib/site.functions.ts`) and the `useSite` hook; editable texts and links live in `site_settings.data` with defaults in `src/lib/site-settings.ts`. Why: every admin change must show on the site without code edits.
+- Admin screens (`src/routes/_authenticated/admin.*`) use the browser client directly; the admin role is enforced by RLS via `has_role`. Why: one enforcement point, no duplicate server checks.
+- Admin-uploaded images go to the private `site-media` bucket and are served by `/api/public/media/$`. Why: public buckets are blocked in this workspace.
+- Coverage is only stated from `coverage_regions` (`src/lib/coverage.ts`); no match means "pending". Why: the site must never claim coverage the company has not registered.
